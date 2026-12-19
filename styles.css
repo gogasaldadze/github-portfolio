@@ -92,6 +92,10 @@ article {
     max-width: 38rem;
 }
 
+.wide {
+    max-width: 44rem;
+}
+
 .stack,
 figcaption {
     color: var(--muted);
