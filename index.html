@@ -4,73 +4,111 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Giorgi Saldadze, Full-Stack Engineer</title>
-<meta name="description" content="Full-stack engineer in Tbilisi. iOS apps I built with one partner made $77.8K in App Store sales in 2026.">
-<link rel="stylesheet" href="styles.css">
+<meta name="description" content="Full-stack engineer in Tbilisi. The iOS apps I built with one partner made $77.8K in App Store sales in 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
-<header>
-<h1>Giorgi Saldadze</h1>
-<p class="lead">Full-stack engineer in Tbilisi. I build Python backends, mobile apps and the payments behind them.</p>
-<nav>
-<a href="assets/Giorgi-Saldadze-CV.pdf">CV (PDF)</a>
-<a href="https://github.com/gogasaldadze">GitHub</a>
-<a href="https://linkedin.com/in/giorgi-saldadze-595062256">LinkedIn</a>
-<a href="mailto:saldadzegoga@gmail.com">saldadzegoga@gmail.com</a>
-<a href="tel:+995598609901">+995 598 609 901</a>
+<header class="hero">
+<nav class="wrap bar" aria-label="Main">
+<a class="name" href="#top" id="top">Giorgi Saldadze</a>
+<a href="#work">Work</a>
+<a href="#experience">Experience</a>
+<a href="#contact">Contact</a>
 </nav>
+<div class="wrap intro">
+<h1>I build apps people pay for.</h1>
+<div>
+<p>I'm a full-stack engineer in Tbilisi. In 2026, the iOS apps I built with one partner made <strong>$77.8K in App Store sales</strong>.</p>
+<p class="actions"><a class="button" href="assets/Giorgi-Saldadze-CV.pdf">Download CV</a><a href="mailto:saldadzegoga@gmail.com">Email me</a></p>
+</div>
+</div>
 </header>
+
 <main>
-<section>
-<h2>Revenue</h2>
-<p class="amount">$77.8K</p>
-<p>App Store sales in 2026 from iOS apps I built with one partner. Gross sales, January 1 to December 17. Daily sales passed $1,000 in September.</p>
-<div class="charts">
-<figure><a href="assets/sales-jan-sep-2026.png"><img src="assets/sales-jan-sep-2026.png" width="1720" height="570" alt="App Store Connect chart: $69.2K in sales, January 1 to September 18, 2026"></a><figcaption>Jan 1 to Sep 18, 2026: $69.2K</figcaption></figure>
-<figure><a href="assets/sales-sep-dec-2026.png"><img src="assets/sales-sep-dec-2026.png" width="1670" height="589" alt="App Store Connect chart: $8.62K in sales, September 19 to December 17, 2026"></a><figcaption>Sep 19 to Dec 17, 2026: $8.62K</figcaption></figure>
+<section class="wrap sales" aria-label="App Store sales">
+<figure class="main-chart"><a href="assets/sales-jan-sep-2026.png"><img src="assets/sales-jan-sep-2026.png" width="1723" height="570" alt="App Store Connect chart: $69.2K in sales, January 1 to September 18, 2026"></a></figure>
+<p class="sales-note"><strong>$69.2K from January 1 to September 18</strong>, and $8.62K from September 19 to December 17. Both charts are from App Store Connect and show gross sales.</p>
+<figure class="side-chart"><a href="assets/sales-sep-dec-2026.png"><img src="assets/sales-sep-dec-2026.png" width="1674" height="589" alt="App Store Connect chart: $8.62K in sales, September 19 to December 17, 2026"></a></figure>
+</section>
+
+<section class="wrap" id="work">
+<h2>Work</h2>
+
+<article class="feature finder">
+<div class="feature-text">
+<img class="icon" src="assets/icon-finder.webp" width="72" height="72" alt="">
+<h3><a href="https://findthedevice.com">Find My Device</a></h3>
+<p>Finds lost headphones, watches and trackers. It turns a noisy Bluetooth signal into a distance you can follow.</p>
+<p class="stack">SwiftUI, CoreBluetooth, Kotlin, Jetpack Compose</p>
+</div>
+<div class="phones">
+<img src="assets/finder-list.webp" width="540" height="1080" loading="lazy" alt="List of nearby Bluetooth devices with distances">
+<img src="assets/finder-close.webp" width="540" height="1080" loading="lazy" alt="Finder screen showing a phone about 0.4 metres away">
+<img src="assets/finder-saved.webp" width="540" height="1080" loading="lazy" alt="Saved devices">
+</div>
+</article>
+
+<article class="feature teams">
+<div class="feature-text">
+<h3><a href="https://www.2ndnumber.co">Second Number for Teams</a></h3>
+<p>Call center software that runs in the browser, with team roles, phone numbers and card billing.</p>
+<p class="stack">React, TypeScript, FastAPI, WebRTC, Stripe</p>
+</div>
+<img class="site" src="assets/teams.webp" width="1340" height="760" loading="lazy" alt="Second Number for Teams home page">
+</article>
+
+<div class="pair">
+<article class="tile phone">
+<img class="icon" src="assets/icon-phone.webp" width="112" height="112" loading="lazy" alt="">
+<h3>Second Phone</h3>
+<p>A second US or Canada number with calls, SMS, voicemail and eSIM, on iOS and Android.</p>
+<p class="stack">SwiftUI, Kotlin, FastAPI, Telnyx, RevenueCat</p>
+</article>
+<article class="tile flight">
+<img class="icon" src="assets/icon-flight.webp" width="112" height="112" loading="lazy" alt="">
+<h3>Flight Tracker</h3>
+<p>Live flights on a map, with push alerts when something changes.</p>
+<p class="stack">SwiftUI, MapKit, FastAPI, AirNav</p>
+</article>
+</div>
+
+<h3 class="more-title">More builds</h3>
+<ul class="more">
+<li><img class="icon" src="assets/icon-storm.webp" width="64" height="64" loading="lazy" alt=""><div><b>StormScope</b><p>Weather radar and storm alerts from public data.</p></div></li>
+<li><img class="icon" src="assets/icon-trackline.webp" width="64" height="64" loading="lazy" alt=""><div><b>TrackLine</b><p>Records drives by GPS and ranks drivers.</p></div></li>
+<li><img class="icon" src="assets/icon-fax.webp" width="64" height="64" loading="lazy" alt=""><div><b>Fax</b><p>Sends faxes from a phone and tracks delivery.</p></div></li>
+<li><img class="icon" src="assets/icon-pdf.webp" width="64" height="64" loading="lazy" alt=""><div><b>PDF Converter</b><p>Scans, signs and converts files on the device.</p></div></li>
+<li><img class="icon" src="assets/icon-chat.webp" width="64" height="64" loading="lazy" alt=""><div><b>Atlas AI</b><p>Chat app that streams several AI models through one API.</p></div></li>
+</ul>
+<p class="also">I also built a dog training app with a RAG assistant, the Airoam eSIM store, an AI video effects app, a Windows PDF editor and a tool that drafts Klaviyo email campaigns.</p>
+<p class="also">Open source: <a href="https://github.com/gogasaldadze/fastapi_revenuecat">fastapi_revenuecat</a>, <a href="https://github.com/gogasaldadze/rtl8852be-wifi-fix">rtl8852be-wifi-fix</a> and <a href="https://github.com/gogasaldadze/monitor-internal-resize">monitor-internal-resize</a>.</p>
+</section>
+
+<section class="wrap" id="experience">
+<h2>Experience</h2>
+<div class="job"><p class="when">Jul 2024 to present</p><div><h3>Full-Stack Engineer, ALLSTARSIT</h3><p>Client: Imagry, autonomous driving. I run the annotation portal on AWS EKS for about 100 users and built the internal annotation tool. I also refactor the Django backend of the team's CVAT fork, add 3D LiDAR features and run Dockerized batch jobs on AWS. Now building the UI of a vehicle monitor.</p></div></div>
+<div class="job"><p class="when">Apr to Aug 2025</p><div><h3>Backend Engineer (contract), LeverX</h3><p>Django REST APIs connected to SAP systems for an enterprise client.</p></div></div>
+<div class="job"><p class="when">Mar to Jul 2023</p><div><h3>Backend Engineer, Ilia State University</h3><p>Flask services for the student and staff portal.</p></div></div>
+<div class="job"><p class="when">Mar 2021 to Jun 2023</p><div><h3>Senior Content Moderator, Teleperformance</h3><p>Content safety and quality.</p></div></div>
+<div class="job"><p class="when">Education</p><div><h3>M.Sc. DevOps, Business and Technology University</h3><p>2023 to present</p><h3>B.Sc. Computer Science, Tbilisi State University</h3><p>2021</p></div></div>
+</section>
+
+<section class="claude">
+<div class="wrap">
+<h2>Claude Code expert</h2>
+<div><p>I run multi-agent development: one agent plans and reviews, others write the code and run the tests.</p>
+<p>My setup has custom agents, permission guardrails, MCP servers and my own rulebooks for Stripe, RevenueCat, App Store and Google Play releases.</p></div>
 </div>
 </section>
-
-<section>
-<h2>Products</h2>
-<article><h3>Second Phone</h3><p>Virtual US and Canada numbers with calls, SMS, voicemail and eSIM. Native iOS and Android apps on one backend, with 980+ backend tests.</p><p class="stack">SwiftUI, Kotlin, FastAPI, PostgreSQL, Telnyx, RevenueCat</p></article>
-<article><h3><a href="https://www.2ndnumber.co">Second Number for Teams</a></h3><p>Browser calling for call centers, with team roles and card billing. Covered by 2,600+ tests.</p><p class="stack">React, TypeScript, FastAPI, WebRTC, Stripe</p></article>
-<article><h3><a href="https://findthedevice.com">Find My Device</a></h3><p>Finds lost Bluetooth headphones, watches and trackers by filtering live signal strength into a distance estimate. iOS and Android.</p><p class="stack">SwiftUI, CoreBluetooth, Kotlin, Jetpack Compose</p></article>
-<article><h3>Flight Tracker</h3><p>Live flights on a map from AirNav data, with push alerts.</p><p class="stack">SwiftUI, MapKit, FastAPI</p></article>
-<article><h3>Dog training app</h3><p>Training programs plus an AI assistant that answers from the app's own content and checks its citations.</p><p class="stack">SwiftUI, FastAPI, PostgreSQL, pgvector, OpenAI</p></article>
-<article><h3>Airoam</h3><p>eSIM store with checkout, refunds and automatic provisioning.</p><p class="stack">React, TypeScript, FastAPI, Stripe, Airalo</p></article>
-<article><h3>StormScope</h3><p>Severe weather app with animated radar, storm alerts and a 10-day forecast, built on public weather data.</p><p class="stack">SwiftUI, Python, Redis</p></article>
-<article><h3>TrackLine</h3><p>Records drives with GPS and motion sensors, then ranks drivers on leaderboards.</p><p class="stack">SwiftUI, FastAPI, PostgreSQL</p></article>
-<article><h3>Fax</h3><p>Sends faxes from a phone and tracks delivery. iOS and Android.</p><p class="stack">SwiftUI, Kotlin, FastAPI, Telnyx</p></article>
-<article><h3>PDF tools</h3><p>An Android scanner and converter that works on the device, and a Windows editor that changes existing text in place.</p><p class="stack">Kotlin, Python</p></article>
-<article><h3>AI chat and video</h3><p>A chat app that streams several models through one API, and a template based video effects app.</p><p class="stack">SwiftUI, FastAPI, OpenAI, Gemini, Replicate, fal.ai</p></article>
-<article><h3>Campaign Engine</h3><p>Turns design exports into draft email campaigns across many Klaviyo accounts, with automated checks.</p><p class="stack">FastAPI, Next.js, Klaviyo, Figma</p></article>
-</section>
-
-<section>
-<h2>Claude Code expert</h2>
-<p class="wide">I run multi-agent development: one agent plans and reviews, others write the code and run the tests. My setup has custom agents, permission guardrails, MCP servers and my own rulebooks for Stripe, RevenueCat, App Store and Google Play releases. I use it across web, iOS, Android and backend projects.</p>
-</section>
-
-<section>
-<h2>Open source</h2>
-<article><h3><a href="https://github.com/gogasaldadze/fastapi_revenuecat">fastapi_revenuecat</a></h3><p>FastAPI template for RevenueCat subscriptions: verified webhooks and server side entitlements.</p></article>
-<article><h3><a href="https://github.com/gogasaldadze/rtl8852be-wifi-fix">rtl8852be-wifi-fix</a></h3><p>One command fix for slow and unstable WiFi on Realtek RTL8852BE cards.</p></article>
-<article><h3><a href="https://github.com/gogasaldadze/monitor-internal-resize">monitor-internal-resize</a></h3><p>Plays Counter-Strike 2 at a smaller screen size on a large monitor.</p></article>
-</section>
-
-<section>
-<h2>Experience</h2>
-<article><h3>Full-Stack Engineer, ALLSTARSIT</h3><p class="stack">Jul 2024 to present. Client: Imagry, autonomous driving</p><p>I run the annotation portal on AWS EKS for about 100 users and built the internal annotation tool. I also refactor the Django backend of the team's CVAT fork, add 3D LiDAR features, run Dockerized batch jobs on AWS and convert MKV video into JPEG frames. Now building the UI of a vehicle monitor.</p></article>
-<article><h3>Backend Engineer (contract), LeverX</h3><p class="stack">Apr 2025 to Aug 2025</p><p>Django REST APIs connected to SAP systems for an enterprise client.</p></article>
-<article><h3>Backend Engineer, Ilia State University</h3><p class="stack">Mar 2023 to Jul 2023</p><p>Flask services for the student and staff portal.</p></article>
-<article><h3>Senior Content Moderator, Teleperformance</h3><p class="stack">Mar 2021 to Jun 2023</p><p>Content safety and quality work before I moved into engineering full time.</p></article>
-</section>
-
-<section>
-<h2>Education</h2>
-<p>M.Sc. DevOps, Business and Technology University (BTU), 2023 to present</p>
-<p>B.Sc. Computer Science, Tbilisi State University, 2021</p>
-</section>
 </main>
+
+<footer class="wrap" id="contact">
+<h2>Have something to build?</h2>
+<p class="mail"><a href="mailto:saldadzegoga@gmail.com">saldadzegoga@gmail.com</a></p>
+<p class="links"><a href="tel:+995598609901">+995 598 609 901</a><a href="https://github.com/gogasaldadze">GitHub</a><a href="https://linkedin.com/in/giorgi-saldadze-595062256">LinkedIn</a><a href="assets/Giorgi-Saldadze-CV.pdf">CV (PDF)</a></p>
+</footer>
 </body>
 </html>
