@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700;800&display=swap">
-<link rel="stylesheet" href="styles.css?v=5">
+<link rel="stylesheet" href="styles.css?v=7">
 </head>
 <body>
 <header class="hero">
@@ -21,17 +21,17 @@
 <div class="wrap intro">
 <h1>I build apps people pay for.</h1>
 <div>
-<p>I'm a full-stack engineer in Tbilisi. In 2026, the iOS apps I built with one partner made <strong>$77.8K in App Store sales</strong>.</p>
-<p class="actions"><a class="button" href="assets/Giorgi-Saldadze-CV.pdf">Download CV</a><a href="mailto:saldadzegoga@gmail.com">Email me</a></p>
+<p>I'm a full-stack engineer in Tbilisi. In 2026, the iOS apps I built with one partner made <strong>$77.8K in App Store sales</strong>. It's my passive income next to a full-time engineering job.</p>
+<p class="actions"><a class="button" href="assets/Giorgi-Saldadze-CV.pdf">Download CV</a><a href="mailto:saldadzegoga@gmail.com" data-message>Email me</a></p>
 </div>
 </div>
 </header>
 
 <main>
 <section class="wrap sales" aria-label="App Store sales">
-<figure class="main-chart"><a href="assets/sales-jan-sep-2026.png"><img src="assets/sales-jan-sep-2026.png" width="1723" height="570" alt="App Store Connect chart: $69.2K in sales, January 1 to September 18, 2026"></a></figure>
+<figure class="main-chart"><a href="assets/sales-jan-sep-2026.png" data-zoom><img src="assets/sales-jan-sep-2026.png" width="1723" height="570" alt="App Store Connect chart: $69.2K in sales, January 1 to September 18, 2026"></a></figure>
 <p class="sales-note"><strong>$69.2K from January 1 to September 18</strong>, and $8.62K from September 19 to December 17. Both charts are from App Store Connect and show gross sales.</p>
-<figure class="side-chart"><a href="assets/sales-sep-dec-2026.png"><img src="assets/sales-sep-dec-2026.png" width="1674" height="589" alt="App Store Connect chart: $8.62K in sales, September 19 to December 17, 2026"></a></figure>
+<figure class="side-chart"><a href="assets/sales-sep-dec-2026.png" data-zoom><img src="assets/sales-sep-dec-2026.png" width="1674" height="589" alt="App Store Connect chart: $8.62K in sales, September 19 to December 17, 2026"></a></figure>
 </section>
 
 <section class="wrap" id="work">
@@ -83,6 +83,14 @@
 <p class="also">Open source: <a href="https://github.com/gogasaldadze/fastapi_revenuecat">fastapi_revenuecat</a>, <a href="https://github.com/gogasaldadze/rtl8852be-wifi-fix">rtl8852be-wifi-fix</a> and <a href="https://github.com/gogasaldadze/monitor-internal-resize">monitor-internal-resize</a>.</p>
 </section>
 
+<section class="wrap love">
+<h2>I love TypeScript and Python</h2>
+<div class="languages">
+<div class="typescript"><h3>TypeScript</h3><p>My pick for everything in the browser. Second Number for Teams and the annotation tool at work are both React and TypeScript.</p></div>
+<div class="python"><h3>Python</h3><p>My pick for everything behind it. FastAPI runs my own products, and Django runs the annotation tools at work.</p></div>
+</div>
+</section>
+
 <section class="wrap" id="experience">
 <h2>Experience</h2>
 <div class="job"><p class="when">Jan 2026 to present</p><div><h3>Partner (50%), We Up LLC</h3><p>I co-own the company that publishes Second Phone, Fax and PDF Converter on Google Play, and I build its products.</p></div></div>
@@ -103,8 +111,26 @@
 
 <footer class="wrap" id="contact">
 <h2>Have something to build?</h2>
-<p class="mail"><a href="mailto:saldadzegoga@gmail.com">saldadzegoga@gmail.com</a></p>
+<p class="mail"><a href="mailto:saldadzegoga@gmail.com" data-message>saldadzegoga@gmail.com</a></p>
 <p class="links"><a href="tel:+995598609901">+995 598 609 901</a><a href="https://github.com/gogasaldadze">GitHub</a><a href="https://linkedin.com/in/giorgi-saldadze-595062256">LinkedIn</a><a href="assets/Giorgi-Saldadze-CV.pdf">CV (PDF)</a></p>
 </footer>
+<dialog class="zoom" id="zoom" aria-label="Sales chart">
+<div class="zoom-scroll"><img src="assets/sales-jan-sep-2026.png" width="1723" height="570" alt=""></div>
+<button class="close" type="button" aria-label="Close">&times;</button>
+</dialog>
+<dialog class="bubble" id="message" aria-labelledby="message-title">
+<form action="https://formsubmit.co/ajax/saldadzegoga@gmail.com" method="post">
+<div class="bubble-head"><h2 id="message-title">Message Giorgi</h2><button class="close" type="button" aria-label="Close">&times;</button></div>
+<label for="from">Your email</label>
+<input id="from" name="email" type="email" autocomplete="email" placeholder="you@company.com" maxlength="200" required autofocus>
+<label for="text">Message</label>
+<textarea id="text" name="message" rows="4" maxlength="4000" required></textarea>
+<input type="hidden" name="_subject" value="New message from your portfolio">
+<input class="trap" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="status" role="status"></p>
+<button class="send" type="submit">Send message</button>
+</form>
+</dialog>
+<script src="script.js?v=2" defer></script>
 </body>
 </html>
