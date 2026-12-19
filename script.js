@@ -11,6 +11,7 @@ function openBubble(trigger) {
     const anchor = trigger.getBoundingClientRect();
 
     status.textContent = "";
+    bubble.classList.remove("is-sent");
     bubble.style.top = `${window.scrollY}px`;
     bubble.showModal();
 
@@ -46,8 +47,11 @@ async function sendMessage(event) {
         if (!response.ok || String(result.success) !== "true") {
             throw new Error("Message was not accepted");
         }
+        bubble.querySelector(".sent-text").textContent = form.elements.message.value;
         form.reset();
-        status.textContent = "Message sent. I'll reply to your email.";
+        status.textContent = "";
+        bubble.classList.add("is-sent");
+        bubble.querySelector(".sent h2").focus({ preventScroll: true });
     } catch {
         status.textContent = "Message not sent. Try again, or write to saldadzegoga@gmail.com.";
     } finally {
@@ -63,7 +67,9 @@ document.querySelectorAll("[data-message]").forEach((trigger) => {
 });
 
 form.addEventListener("submit", sendMessage);
-bubble.querySelector(".close").addEventListener("click", () => bubble.close());
+bubble.querySelectorAll(".close, .done").forEach((button) => {
+    button.addEventListener("click", () => bubble.close());
+});
 bubble.addEventListener("click", (event) => {
     if (event.target === bubble) bubble.close();
 });

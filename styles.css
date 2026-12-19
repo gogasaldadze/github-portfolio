@@ -453,6 +453,69 @@ footer {
     outline-offset: 2px;
 }
 
+.sent {
+    position: absolute;
+    inset: 0;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    padding: 1.25rem;
+    text-align: center;
+}
+
+.bubble.is-sent form {
+    visibility: hidden;
+}
+
+.bubble.is-sent .sent {
+    display: flex;
+}
+
+.sent-text {
+    align-self: flex-end;
+    display: -webkit-box;
+    max-width: 85%;
+    padding: 0.6rem 1rem;
+    border-radius: 1.25rem 1.25rem 0.3rem;
+    background: var(--blue);
+    color: #ffffff;
+    text-align: left;
+    overflow: hidden;
+    overflow-wrap: anywhere;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    animation: fly 0.55s cubic-bezier(0.2, 1.15, 0.4, 1) both;
+}
+
+.check {
+    width: 5rem;
+    margin-block: auto 1rem;
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    animation: pop 0.35s 0.45s cubic-bezier(0.2, 1.4, 0.4, 1) both;
+}
+
+.check circle {
+    fill: #1f9d55;
+}
+
+.check path {
+    stroke: #ffffff;
+    stroke-width: 5;
+    stroke-dasharray: 38;
+    animation: draw 0.35s 0.7s ease-out both;
+}
+
+.sent h2:focus {
+    outline: none;
+}
+
+.bubble .done {
+    width: 100%;
+    margin-top: auto;
+}
+
 .trap {
     display: none;
 }
@@ -577,6 +640,22 @@ footer {
     background: #ffd43b;
 }
 
+@keyframes fly {
+    from {
+        opacity: 0;
+        transform: translateY(14rem) scale(0.9);
+    }
+}
+
+@keyframes draw {
+    from {
+        stroke-dashoffset: 38;
+    }
+    to {
+        stroke-dashoffset: 0;
+    }
+}
+
 @keyframes pop {
     from {
         opacity: 0;
@@ -648,6 +727,9 @@ footer {
     }
 
     .bubble[open],
+    .sent-text,
+    .check,
+    .check path,
     .zoom[open] {
         animation: none;
     }
