@@ -175,8 +175,7 @@ h3 {
     font-weight: 800;
 }
 
-.feature p,
-.tile p {
+.feature p {
     margin-top: 0.75rem;
 }
 
@@ -246,23 +245,18 @@ h3 {
     border-top-right-radius: 0.75rem;
 }
 
-.pair {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 2.5rem;
-    margin-top: 2.5rem;
+.second {
+    background: #d9cdf2;
 }
 
-.tile {
-    padding: clamp(1.5rem, 4vw, 3rem);
-    border-radius: 1.5rem;
-    background: var(--mist);
+.second .phones img {
+    border: 0;
+    border-radius: 1.1rem;
 }
 
-.tile h3 {
-    margin-top: 1.5rem;
-    font-size: 1.75rem;
-    font-weight: 800;
+.feature .button {
+    display: inline-block;
+    margin-top: 0.5rem;
 }
 
 .more-title {
@@ -380,14 +374,9 @@ footer {
     .sales,
     .finder,
     .teams,
-    .pair,
     .job,
     .claude .wrap {
         grid-template-columns: 1fr;
-    }
-
-    .pair {
-        gap: 1.25rem;
     }
 
     .feature {
